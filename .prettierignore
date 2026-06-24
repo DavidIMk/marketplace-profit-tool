@@ -1,0 +1,12 @@
+.next/
+out/
+build/
+coverage/
+node_modules/
+package-lock.json
+*.tsbuildinfo
+next-env.d.ts
+
+# Managed agent rule files
+AGENTS.md
+CLAUDE.md
